@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Saroop%20Kumar%20Sarkar&fontColor=ffffff&fontSize=44&desc=B.Tech%20CSE%20(Blockchain)%20at%20VIT-AP%20University&descAlignY=60" width="100%" alt="Saroop Kumar Sarkar, B.Tech CSE (Blockchain) at VIT-AP University" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0f3d2e,100:238636&height=260&section=header&text=Saroop%20Kumar%20Sarkar&fontColor=ffffff&fontSize=50&fontAlignY=35&desc=Blockchain%20%7C%20Quant%20%7C%20CSE%20at%20VIT-AP%20University&descSize=19&descAlignY=57&animation=fadeIn" width="100%" alt="Saroop Kumar Sarkar, B.Tech CSE (Blockchain) at VIT-AP University" />
 </p>
 
 <p align="center">
